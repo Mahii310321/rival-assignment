@@ -31,6 +31,5 @@ pnpm-debug.log*
 bin/
 *.test
 
-# Database and generated clients
-backend-node/prisma/migrations/
-
+# Database
+postgres-data/

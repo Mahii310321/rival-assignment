@@ -62,6 +62,35 @@ Health check:
 curl http://localhost:4000/api/health
 ```
 
+Prisma setup:
+
+```bash
+cd backend-node
+npm install
+npm run prisma:generate
+npm run prisma:migrate
+```
+
+If your shell picks an older Node version, switch to Node 22 first:
+
+```bash
+nvm use 22
+```
+
+## Database
+
+Start PostgreSQL:
+
+```bash
+docker-compose up -d postgres
+```
+
+Stop PostgreSQL:
+
+```bash
+docker-compose down
+```
+
 ## Run Frontend And Backend
 
 Use two terminal windows.
