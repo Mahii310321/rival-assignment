@@ -32,3 +32,16 @@ This project is being built incrementally. Milestone 1 only initializes the repo
 - Both backend implementations will use port `4000`.
 - The frontend will read the API URL from `NEXT_PUBLIC_API_URL`.
 
+## Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+The frontend runs at `http://localhost:3000` and expects:
+
+```bash
+NEXT_PUBLIC_API_URL=http://localhost:4000/api
+```
