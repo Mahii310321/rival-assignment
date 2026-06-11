@@ -45,3 +45,41 @@ The frontend runs at `http://localhost:3000` and expects:
 ```bash
 NEXT_PUBLIC_API_URL=http://localhost:4000/api
 ```
+
+## Node Backend
+
+```bash
+cd backend-node
+npm install
+npm run dev
+```
+
+The Node backend runs at `http://localhost:4000`.
+
+Health check:
+
+```bash
+curl http://localhost:4000/api/health
+```
+
+## Run Frontend And Backend
+
+Use two terminal windows.
+
+Terminal 1:
+
+```bash
+cd backend-node
+npm install
+npm run dev
+```
+
+Terminal 2:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Then open `http://localhost:3000`.
